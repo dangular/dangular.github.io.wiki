@@ -32,7 +32,7 @@ September 2004 – January 2007
 
 #### Rules Engine Consultant
 December 2001 – September 2004
-> Independent technology consultant specializing in Java technologies and Business Rules Engines. Clients included 21st Century Insurance.  Former integration partner with iLog for the JRules product. Also a full-time student during this period, earning a Master's in Software Engineering from Penn State University.
+> Independent technology consultant specializing in Java technologies and Business Rules Engines. Clients included leading direct marketing auto insurance company 21st Century Insurance.  Former integration partner with iLog for the JRules product. Also a full-time student during this period, earning a Master's in Software Engineering from Penn State University.
 
 #### COO, Co-founder
 ##### Kemper Auto and Home Insurance
