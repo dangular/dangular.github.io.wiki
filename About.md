@@ -42,7 +42,7 @@ November 1997 – December 2001
 #### Senior Product Manager
 ##### Viking Insurance Company of Wisconsin
 1994 – 1995
-> Managed non-standard auto products in California
+> Managed non-standard auto products in California.
 
 #### Product Manager
 ##### Progressive Insurance
