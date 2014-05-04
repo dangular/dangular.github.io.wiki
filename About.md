@@ -6,7 +6,7 @@
 ### Experience
 ####Independent Consultant and Senior Architect
 May 2012 – Present
-> Independent consultant and software architect, based out of greater **Philadelphia** area. Current or former clients include Comcast, Wells Fargo, GSI Commerce, Storeroom Solutions, 21st Century Insurance, and PJM. Certified JAVA Enterprise Architect.
+> Independent consultant and software architect, based out of greater **Philadelphia** area. Current or former clients include Comcast, Wells Fargo, GSI Commerce/eBay, Storeroom Solutions, 21st Century Insurance, and PJM. Certified JAVA Enterprise Architect.
 
 ##### Recent Projects 
 | Client        | Dates         | Description    |          
