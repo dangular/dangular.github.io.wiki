@@ -11,7 +11,8 @@ May 2012 – Present
 ##### Recent Projects 
 | Client        | Dates         | Description    |          
 | ------------- | ------------- | -------------- |
-| Wells Fargo   | Dec-2013 - Present | Consultant to architecture team and Angular.js specialist assisting in massive effort to re-architect critical business application to single page web design based upon Angular.js framework communicating with Java/Spring server side.  Responsibilities include design of client side patterns, directive development, training, and code reviews. |
+| Comcast       | Jun-2014 - Present | Consultant responsible for developing the framework that will serve as the basis for all applications utilized by Comcast personnel to manage menus, content, authorizations and entitlements for video on demand (VOD) infrastructure. Technologies include Angular.js and Twitter Bootstrap on the client side along with server side Java, specifically leveraging Spring projects such as Spring Boot, Spring Security, and Spring Integration. |  
+| Wells Fargo   | Dec-2013 - Jun-2014 | Consultant to architecture team and Angular.js specialist assisting in massive effort to re-architect critical business application to single page web design based upon Angular.js framework communicating with Java/Spring server side.  Responsibilities include design of client side patterns, directive development, training, and code reviews. |
 | Comcast      | May-2012 - Dec 2013 | Personally designed and developed web applications used in the management and administration of menus and content for the legacy as well as new Xfinity X1/X2 platform.  Technologies included MEAN stack components such as Angular.js, Node.js, Express, and MongoDB as well as Java-based technologies such as Spring, Hibernate, and SOLR full text search. | 
 
 
